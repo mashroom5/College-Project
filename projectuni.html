@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="projectuni.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Personal Journal</title>
+</head>
+
+<body>
+  <div id="intro">
+    <h1 class="headingtit">Welcome To Zahraa's Journal</h1>
+    <nav>
+      <ul>
+        <li><a href="#aboutme">About Me</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#knowledge">Knowledge</a></li>
+        <li><a href="#hbyou">How About You?</a></li>
+        <li><a href="#foot">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="slider">
+    <div class="slide-track">
+      <img src="yarnimg.jpg" alt="Yarn">
+      <img src="fisheyecat.jpg" alt="silly cat">
+      <img src="vewncat.jpg" alt="vewncat">
+      <img src="dune.jpg" alt="Dune book">
+      <img src="motherproductt.jpg" alt="Mother by product">
+
+      <img src="advtime.jpg" alt="Adventure time">
+      <img src="frog.jpg" alt="Frog">
+      <img src="regshow.jpg" alt="Regular Show">
+      <img src="vewndesk.jpg" alt="Regular Show">
+      <img src="theoofice.jpg" alt="Regular Show">
+      <img src="donnadirty.jpg" alt="Regular Show">
+
+      <img src="gonegirl.jpg" alt="Regular Show">
+      <img src="adventuretime.jpg" alt="Regular Show">
+    </div>
+  </div>
+
+  <main>
+    <article id="aboutme">
+      <div class="articles">
+        <div style="display: flex; flex-direction: row; align-items: center; gap: 10px;">
+          <img src="me.jpg" id="myself">
+          <h2>About Me</h2>
+        </div>
+        <p>Hi my name's Zahraa, I was born and raised here, in Baghdad. I study cyber secuirty in University of
+          Technology, it's been fun here.
+          I love cats, and animals in general (living as a frog FOREVER!). I am obssessed with food (obviousely, I can't
+          live with out it).
+          I like the concepts of minimalism and absurdism, it aligns well with my religious and spirtual values. <br>
+          Ohh! I'm an infp (4w5) btw, what's your mbti? you can answer me in my small silly form OwO.
+        </p>
+      </div>
+    </article>
+
+    <section id="hobbies">
+      <h2 class="section-title">My Free Time Silliness</h2>
+
+      <div class="hobbies-grid">
+        <article class="hobby-card">
+          <h3>Crocheting</h3>
+          <div class="mini-slider">
+          </div>
+          <p>Explored Crocheting last year, I like making plushies and cardigans, I made myself one this winter!</p>
+        </article>
+
+        <article class="hobby-card">
+          <h3>Sketching</h3>
+          <p>I like to sketch messy thing with my pen, I grab it not really knowing what I want to draw, I always find
+            myself drawing things that don't exist, last week I drew an anxious fly OwO</p>
+        </article>
+
+        <article class="hobby-card">
+          <h3>Cinema</h3>
+          <p>I am a big fan of movies and indie filmmakers, I grew up next to the TV watching a movie almost every night
+            in the summer, I haven't done that in years and embrace the beauty and the value of watching a film.
+            I also love to follow indie artists like <a href="https://www.youtube.com/@prroductt"
+              target="_blank">Product</a> and <a href="https://www.youtube.com/channel/UCd0zIZlbgvEifm_hd3FwlBQ"
+              target="_blank">Vewn</a>
+          </p>
+        </article>
+
+        <article class="hobby-card">
+          <h3>Reading</h3>
+          <p>I am not much of a reader (been trying to) I'm currently enjoying Dune novel series, I also highly enjoyed
+            Gone Girl and The Handmaid's Tale.
+            I like reading novels especially non fiction, I learn from them more than so called &quot;self help&quot;
+            books.
+          </p>
+        </article>
+      </div>
+    </section>
+    <section id="knowledge">
+      <h2 class="section-title" style="color: #e73232;">Knowledge Base</h2>
+      <div class="knowledge-container">
+
+        <article class="skill-box">
+          <div class="icon">🔒</div>
+          <h3>Cyber Security</h3>
+          <p>Cyber Security is the major I chose to study, I am interested in offensive security, and I am still a beginner in the field.
+            I'm currently studying the field using <a href="https://tryhackme.com/">TryHackMe</a> website as a resource for my education.
+          </p>
+          <span class="tag">Major</span>
+        </article>
+
+        <article class="skill-box">
+          <div class="icon"><code>&lt;/&gt;</code></div>
+          <h3>Coding</h3>
+          <p>Currently enrolled in <a href="https://www.freecodecamp.org/learn/responsive-web-design-v9/">freecodecamp Responsive Web Design Certification</a> 
+          course, trying to finish it to start my Backend Journey.  </p>
+        </article>
+
+        <article class="skill-box">
+          <div class="icon">💻</div>
+          <h3>Computer Science</h3>
+          <p>I am more interested in getting to know the computer I'm dealing with to the very single bit of it, I like reading CS books that were written at the very early and infant stage of the field.</p>
+        </article>
+
+        <article class="skill-box">
+          <div class="icon">∑</div>
+          <h3>Mathematics</h3>
+          <p>My reason of choosing computer science is my love and admiration for Mathematics, the art of logic and computation, the very pure science that explains the world.</p>
+        </article>
+
+      </div>
+    </section>
+    <div class="frame-container" id="hbyou" onclick="location.href=hbu.html">
+      <div class="frame-overlay"></div>
+
+      <iframe src="hbu.html" width="100%" height="400px"></iframe>
+    </div>
+
+
+  </main>
+
+  <footer id="foot">
+<h2>Contact</h2>
+    <form>
+      <label for="email">Digital Address (Email)</label>
+      <input type="email" id="user-email" placeholder="example@provider.com">
+    </form>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,93 @@
+#contact-section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#form-container {
+    max-width: 500px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 30px;
+    border: 1px solid #e73232; 
+    border-radius: 8px;
+    box-shadow: 5px 5px 0px #e73232; 
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-family: 'Courier New', monospace;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+
+#submit-btn {
+    background: #e73232;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#submit-btn:hover {
+    background: #333;
+    letter-spacing: 2px;
+}
+.form-section {
+    margin-bottom: 25px;
+    text-align: left;
+    border-top: 1px solid #eee; 
+    padding-top: 15px;
+}
+
+.field-label {
+    font-weight: bold;
+    font-family: 'Courier New', monospace;
+    color: #e73232;
+    margin-bottom: 10px;
+    display: block;
+}
+
+
+.checkbox-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background: white;
+    cursor: pointer;
+}
+
+.radio-container {
+    display: block;
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.radio-container input {
+    margin-right: 10px;
+    accent-color: #e73232;
+}

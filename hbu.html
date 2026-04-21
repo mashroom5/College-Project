@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>HBU Form</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="hbu.css">
+</head>
+
+<body>
+  <form>
+    <section id="contact-section">
+      <h2 class="section-title">Hey Cutie Pie! ^_____^</h2>
+
+      <div id="form-container">
+        <form id="journal-form">
+          <div class="input-group">
+            <label for="username">Name / Nick Name</label>
+            <input type="text" id="username" placeholder="Enter your identity..." required>
+          </div>
+
+          <div class="input-group">
+            <label for="email">Digital Address (Email)</label>
+            <input type="email" id="user-email" placeholder="example@provider.com" required>
+          </div>
+          <div class="form-section">
+            <p class="field-label">Gender</p>
+            <label class="radio-container">Female
+              <input type="radio" name="gender" value="female">
+              <span class="checkmark"></span>
+            </label>
+            <label class="radio-container">Male
+              <input type="radio" name="gender" value="male">
+              <span class="checkmark"></span>
+            </label>
+          </div>
+
+          <div class="form-section">
+            <label for="field" class="field-label">Current Field</label>
+            <select id="field" name="field">
+              <option value="student">College Student</option>
+              <option value="tech">Employed</option>
+              <option value="arts">Chill guy (unemploed)</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-section">
+            <p class="field-label">Academic Focus</p>
+            <div class="checkbox-grid">
+              <input type="text" id="academic" placeholder="e.g. Mathmatics, Art, Engineering...">
+            </div>
+          </div>
+
+          <div class="form-section">
+            <label for="academic" class="field-label">Hobbies and other Interest</label>
+            <input type="text" id="academic" placeholder="e.g. art, sports, literature,...">
+          </div>
+
+          <div class="form-section">
+    <label for="msg" class="field-label">Message (Max 250 words)</label>
+    <textarea id="msg" rows="4" placeholder="Share your thoughts..."></textarea>
+    <p id="word-count-info" style="font-size: 0.8rem; color: #666; text-align: right;">
+        Words: <span id="word-count">0</span>/250
+    </p>
+</div>
+
+          <button type="submit" id="submit-btn">Submit</button>
+        </form>
+      </div>
+    </section>
+  </form>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+    const form = document.getElementById('journal-form');
+    const nameInput = document.getElementById('username');
+    const emailInput = document.getElementById('user-email');
+    const messageInput = document.getElementById('msg');
+    const wordDisplay = document.getElementById('word-count');
+
+    
+    messageInput.addEventListener('input', () => {
+        // Split text by spaces and filter out empty strings
+        const words = messageInput.value.trim().split(/\s+/).filter(word => word.length > 0);
+        const count = words.length;
+        
+        wordDisplay.innerText = count;
+
+        if (count > 250) {
+            wordDisplay.style.color = "#e73232"; 
+            messageInput.style.borderColor = "#e73232";
+        } else {
+            wordDisplay.style.color = "#666";
+            messageInput.style.borderColor = "#ccc";
+        }
+    });
+
+  
+    form.addEventListener('submit', (e) => {
+        e.preventDefault(); // Stop form from refreshing
+
+        const nameValue = nameInput.value.trim();
+        const emailValue = emailInput.value.trim();
+        const words = messageInput.value.trim().split(/\s+/).filter(word => word.length > 0);
+
+        // Name Validation: Minimum 2 characters
+        if (nameValue.length < 2) {
+            alert("Security Alert: Name is too short to verify identity.");
+            return;
+        }
+
+        // Email Validation: Simple Regex Check
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailPattern.test(emailValue)) {
+            alert("Security Alert: Digital Address (Email) format is invalid.");
+            return;
+        }
+
+        // Word Count Check
+        if (words.length > 250) {
+            alert("Transmission Error: Message exceeds the 250-word buffer.");
+            return;
+        }
+
+        // If all checks pass:
+        const btn = document.getElementById('submit-btn');
+        btn.innerText = "Transmitting...";
+        
+        setTimeout(() => {
+            alert("Data validated and sent. Redirecting to secure portal...");
+            window.location.href = "form.html"; 
+        }, 1500);
+    });
+});
+  </script>
+</body>
+
+</html>
